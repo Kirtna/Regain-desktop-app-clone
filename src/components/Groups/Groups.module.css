@@ -1,0 +1,119 @@
+.groupsCard {
+  background-color: var(--card-bg-color);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+.backButton {
+  background: none;
+  border: none;
+  color: var(--primary-color);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.header {
+  font-size: 24px;
+  text-align: center;
+  margin: 0 0 30px 0;
+}
+
+.createGroupSection {
+  margin-bottom: 40px;
+}
+
+.createGroupSection h3, .myGroupsSection h3, .inviteSection h3 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+}
+
+.groupInput {
+  flex-grow: 1;
+  border: 1px solid var(--border-color);
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.groupInput:focus {
+  outline: 2px solid var(--primary-color);
+  border-color: transparent;
+}
+
+.createButton {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0 30px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--border-color);
+  margin: 30px 0;
+}
+
+.groupList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.groupItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--bg-color);
+  padding: 0 15px; /* Adjust padding */
+  border-radius: 8px;
+  font-weight: 500;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.groupName {
+  flex-grow: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0; /* Add padding here instead */
+  cursor: pointer;
+}
+
+.groupItem:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.deleteButton {
+  background: transparent;
+  border: none;
+  color: var(--text-muted-color);
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0 10px;
+  margin-left: 10px;
+  border-left: 1px solid var(--border-color); /* Separator line */
+}
+
+.deleteButton:hover {
+  color: #ef4444; /* red */
+}
+
+.groupItem:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+

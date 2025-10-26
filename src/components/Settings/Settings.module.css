@@ -1,0 +1,84 @@
+.settingsCard {
+  background-color: var(--card-bg-color);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+.backButton {
+  background: none;
+  border: none;
+  color: var(--primary-color);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.header {
+  font-size: 24px;
+  margin: 0 0 10px 0;
+}
+
+.subheader {
+  font-size: 14px;
+  color: var(--text-muted-color);
+  margin: 0 0 20px 0;
+}
+
+.inputContainer {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.appInput {
+  flex-grow: 1;
+  border: 1px solid var(--border-color);
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.appInput:focus {
+  outline: 2px solid var(--primary-color);
+  border-color: transparent;
+}
+
+.addButton {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0 30px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.appList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.appItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--bg-color);
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.deleteButton {
+  background: transparent;
+  border: none;
+  color: var(--text-muted-color);
+  font-size: 22px;
+  cursor: pointer;
+}
+.deleteButton:hover {
+  color: #ef4444; /* red */
+}

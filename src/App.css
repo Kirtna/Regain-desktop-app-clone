@@ -1,0 +1,58 @@
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.dashboard-container {
+  flex-grow: 1;
+}
+
+.main-content {
+  display: flex;
+  gap: 40px;
+}
+
+.todo-wrapper {
+  flex: 1;
+}
+
+.timer-wrapper {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.header-controls {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.nav-button { /* Renamed for general use */
+  background: none;
+  border: 1px solid var(--border-color);
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: var(--text-muted-color);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-button:hover {
+  border-color: var(--text-color);
+  color: var(--text-color);
+}
+
+.hidden {
+  display: none !important;
+}
