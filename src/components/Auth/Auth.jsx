@@ -1,17 +1,18 @@
 import React, { useState } from 'react';
-import { auth, db } from '../../firebase'; // Import db
-import {
-  createUserWithEmailAndPassword,
-  signInWithEmailAndPassword
+import { auth, db } from '../../firebase';
+import { 
+  createUserWithEmailAndPassword, 
+  signInWithEmailAndPassword 
 } from 'firebase/auth';
-import { doc, setDoc } from 'firebase/firestore'; // Import Firestore functions
+// We only need one import for all firestore functions
+import { doc, setDoc, serverTimestamp } from 'firebase/firestore'; 
 import styles from './Auth.module.css';
 
 const Auth = () => {
   const [isLogin, setIsLogin] = useState(true);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
-  const [username, setUsername] = useState(''); // State for the new username field
+  const [username, setUsername] = useState('');
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -24,27 +25,27 @@ const Auth = () => {
         alert(error.message);
       }
     } else {
-      // Sign Up logic (updated)
+      // Sign Up logic
       try {
-        // 1. Create the user
         const userCredential = await createUserWithEmailAndPassword(auth, email, password);
         const user = userCredential.user;
 
-        // 2. Create a document for the user in the 'users' collection
+        // Create the user document in Firestore
         await setDoc(doc(db, "users", user.uid), {
           uid: user.uid,
           username: username,
           email: user.email,
-          totalFocusTime: 0 // Initialize their leaderboard score
+          totalFocusTime: 0,
+          createdAt: serverTimestamp() // This is the new line we added
         });
 
       } catch (error) {
         alert(error.message);
       }
     }
-  };
+  }; // This is the end of the handleSubmit function
 
-  
+  // The extra, duplicated code block has been removed.
 
   return (
     <div className={styles.authContainer}>

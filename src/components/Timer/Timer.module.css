@@ -6,7 +6,16 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  transition: all 0.2s ease-in-out; /* <-- This is the added transition */
+  animation: fadeInSlideUp 0.5s ease-out 0.2s forwards;
 }
+
+/* This is the new hover effect for the card */
+.timerCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
 .timerDisplay {
   position: relative;
   width: 200px;
@@ -35,6 +44,7 @@
   font-size: 56px;
   font-weight: 700;
   font-family: monospace;
+  color: var(--text-color); /* This line fixes the dark mode text */
 }
 .controls {
   display: flex;
@@ -42,7 +52,9 @@
   gap: 15px;
 }
 .mainButton {
-  background-color: var(--primary-color);
+  /* --- Replaces background-color --- */
+  background-image: linear-gradient(45deg, #7c3aed 0%, #a855f7 100%);
+  
   color: white;
   border: none;
   padding: 12px 50px;
@@ -50,11 +62,17 @@
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.2s;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px -3px rgba(124, 58, 237, 0.2);
 }
+
 .mainButton:hover {
-  background-color: #6d28d9;
+  transform: translateY(-2px);
+  
+  /* --- New "Glow" effect --- */
+  box-shadow: 0 6px 20px 0px rgba(124, 58, 237, 0.4);
 }
+
 .resetButton {
   background-color: var(--border-color);
   color: var(--text-muted-color);

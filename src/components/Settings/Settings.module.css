@@ -47,7 +47,9 @@
 }
 
 .addButton {
-  background-color: var(--primary-color);
+  /* --- Replaces background-color --- */
+  background-image: linear-gradient(45deg, #7c3aed 0%, #a855f7 100%);
+
   color: white;
   border: none;
   padding: 0 30px;
@@ -55,6 +57,13 @@
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px -3px rgba(124, 58, 237, 0.2);
+}
+
+.addButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px 0px rgba(124, 58, 237, 0.4);
 }
 
 .appList {

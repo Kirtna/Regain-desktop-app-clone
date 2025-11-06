@@ -4,15 +4,29 @@
   padding: 40px 20px;
 }
 
+/* --- THIS IS THE UPDATED HEADER STYLE --- */
 .app-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  margin-bottom: 40px;
+  display: flex; /* Uses flexbox to position items */
+  justify-content: space-between; /* Pushes stats left, buttons right */
+  align-items: center; /* Aligns them vertically */
+  
+  width: 100%;
+  padding: 16px 40px; /* Adds nice spacing */
+  box-sizing: border-box; /* Ensures padding is included in width */
+
+  /* --- Glass Effect --- */
+  position: sticky; /* Sticks to the top */
+  top: 0;
+  z-index: 10;
+  background-color: hsla(246, 100%, 98%, 0.95); 
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 40px; /* Adds space below the header */
 }
 
 .dashboard-container {
-  flex-grow: 1;
+  /*flex-grow: 1;  Allows dashboard to take up available space */
 }
 
 .main-content {
@@ -37,7 +51,7 @@
   align-items: flex-start;
 }
 
-.nav-button { /* Renamed for general use */
+.nav-button {
   background: none;
   border: 1px solid var(--border-color);
   padding: 8px 16px;
@@ -51,6 +65,18 @@
 .nav-button:hover {
   border-color: var(--text-color);
   color: var(--text-color);
+}
+
+.admin-button {
+  background-color: #f39c12;
+  color: white;
+  border-color: #f39c12;
+}
+
+.admin-button:hover {
+  background-color: #e67e22;
+  border-color: #e67e22;
+  color: white;
 }
 
 .hidden {
